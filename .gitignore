@@ -1,0 +1,15 @@
+# Private inputs: never commit or share
+private/
+_handoff/
+*Handoff*.zip
+Claude-Master-Prompt.txt
+.env*
+.clasp.json
+.clasprc.json
+*.log
+# Generated
+work/
+release/
+node_modules/
+__pycache__/
+

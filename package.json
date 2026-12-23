@@ -1,0 +1,12 @@
+{
+  "name": "ai-shit-by-akshit",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Weekly tech newspaper for Google Sheets and Apps Script. No runtime dependencies.",
+  "scripts": {
+    "test": "node --test \"tests/*.test.cjs\" && python tests/puzzles.py",
+    "build": "node tools/build.cjs",
+    "preview": "node tools/preview.cjs",
+    "diagnose": "node tools/diagnose.cjs"
+  }
+}

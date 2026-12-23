@@ -1,0 +1,20 @@
+/** Runs the real menu flow in the simulator with live public sources and writes preview/. No mail is sent. */
+const fs = require('fs'), path = require('path'), { create, ROOT } = require('./gas.cjs');
+const p = (...a) => path.join(ROOT, ...a), e = create(), pack = JSON.parse(fs.readFileSync(p('dist/artwork-pack.json'), 'utf8')), t0 = Date.now();
+e.run('setup()'); Object.keys(pack).forEach(n => e.run('installArtwork')(n, pack[n]));
+e.run('refreshNow()'); const t1 = Date.now(); console.log(e.alerts[e.alerts.length - 1]);
+const s = e.run('var S=current_();S'), d = s.issue, issue = JSON.parse(JSON.stringify(d));
+const uri = n => 'data:image/png;base64,' + pack[n], img = {}; Object.keys(pack).forEach(n => { img[n] = uri(n); });
+const fonts = '<style>' + fs.readFileSync(p('assets/fonts/fonts.css'), 'utf8') + '</style>', banner = d.problems.length ? 'HELD: ' + d.problems.join('; ') : '';
+const m = e.run('(s)=>message_(s,{email:"reader@example.com",code:""},{OPTOUT_WEBAPP_URL:""},imagesFor_(s.html,s.issue),true)')(s);
+fs.mkdirSync(p('preview'), { recursive: true });
+fs.writeFileSync(p('preview/newspaper.html'), e.run('(d,i,f,b)=>renderWeb_(d,i,f,b)')(d, img, fonts, banner));
+fs.writeFileSync(p('preview/email.html'), m.htmlBody.replace(/cid:(\w+)/g, (_, n) => uri(n)));
+fs.writeFileSync(p('preview/email-images-blocked.html'), m.htmlBody);
+fs.writeFileSync(p('preview/email.txt'), m.body);
+fs.writeFileSync(p('preview/issue.json'), JSON.stringify(issue, null, 1));
+const b64 = x => Buffer.from(x).toString('base64').replace(/.{76}/g, '$&\r\n'), names = Object.keys(m.inlineImages);
+fs.writeFileSync(p('preview/email.eml'), ['Subject: =?UTF-8?B?' + Buffer.from(m.subject).toString('base64') + '?=', 'From: "AI shit By Akshit" <sender@example.com>', 'To: reader@example.com', 'X-Unsent: 1', 'MIME-Version: 1.0', 'Content-Type: multipart/related; boundary="R"', '', '--R', 'Content-Type: multipart/alternative; boundary="A"', '', '--A', 'Content-Type: text/plain; charset=utf-8', 'Content-Transfer-Encoding: base64', '', b64(m.body), '--A', 'Content-Type: text/html; charset=utf-8', 'Content-Transfer-Encoding: base64', '', b64(m.htmlBody), '--A--', ...names.flatMap(n => ['--R', 'Content-Type: image/png; name="' + n + '.png"', 'Content-Transfer-Encoding: base64', 'Content-ID: <' + n + '>', 'Content-Disposition: inline; filename="' + n + '.png"', '', b64(Buffer.from(pack[n], 'base64'))]), '--R--', ''].join('\r\n'));
+const pics = names.reduce((n, k) => n + Buffer.from(pack[k], 'base64').length, 0), lead = d.lead ? d.lead.paras.map(x => x.text).join(' ').split(/\s+/).length : 0;
+const report = { week: d.label, collected: d.collectedText, subject: m.subject, words: d.words, leadWords: lead, linkedStories: d.news.length, htmlKB: +(Buffer.byteLength(m.htmlBody) / 1024).toFixed(1), imagesKB: +(pics / 1024).toFixed(1), images: names.length, emlKB: +(fs.statSync(p('preview/email.eml')).size / 1024).toFixed(0), problems: d.problems, degraded: d.degraded, publishers: [...new Set(d.news.map(x => x.publisher))], secondsCollect: (t1 - t0) / 1000, secondsBuild: (Date.now() - t1) / 1000, mailsSent: e.mails.length, formulas: e.formulas };
+fs.writeFileSync(p('preview/report.json'), JSON.stringify(report, null, 2)); console.log(JSON.stringify(report, null, 1));

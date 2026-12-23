@@ -1,0 +1,31 @@
+{
+  "week": "December 16–22, 2026",
+  "collected": "2026-12-23 13:43 IST",
+  "subject": "[PREVIEW] Mistral unveils 2 new AI models + OpenAI Pauses Experimental AI Model",
+  "words": 1110,
+  "leadWords": 127,
+  "linkedStories": 8,
+  "htmlKB": 39.5,
+  "imagesKB": 251.7,
+  "images": 13,
+  "emlKB": 415,
+  "problems": [],
+  "degraded": [
+    {
+      "source": "GitHub weekly events",
+      "error": "GitHub events: incomplete week, newest event 2026-12-16 14:59:36 UTC, 21/168 hours"
+    }
+  ],
+  "publishers": [
+    "Mistral AI",
+    "Indian Express",
+    "Inc42",
+    "OpenAI",
+    "MediaNama",
+    "Google"
+  ],
+  "secondsCollect": 15.299,
+  "secondsBuild": 17.939,
+  "mailsSent": 0,
+  "formulas": []
+}

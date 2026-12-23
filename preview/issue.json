@@ -1,0 +1,392 @@
+{
+ "key": "2026-12-16",
+ "start": 1797359400000,
+ "end": 1797964200000,
+ "label": "December 16–22, 2026",
+ "number": 1,
+ "volume": 1,
+ "collected": 1798013598593,
+ "collectedText": "2026-12-23 13:43 IST",
+ "lead": {
+  "url": "https://mistral.ai/news/mistral-5/",
+  "title": "Mistral 5 Nano and Flash",
+  "lines": [
+   {
+    "text": "MISTRAL UNVEILS",
+    "width": 6.82
+   },
+   {
+    "text": "2 NEW AI MODELS",
+    "width": 6.75,
+    "red": 3
+   }
+  ],
+  "deck": "Mistral AI and Indian Express both had something to say.",
+  "paras": [
+   {
+    "text": "Mistral AI’s announcement did the rounds this week. Indian Express summed it up: “Mistral AI has unveiled two new AI models, Nano and Flash, developed with Nvidia, focusing on faster performance, lower costs and advanced AI capabilities.”"
+   },
+   {
+    "text": "Developers noticed too. The Hacker News thread had 1,699 points and 400 comments when we collected it."
+   },
+   {
+    "head": "Who should care",
+    "text": "Developers choosing the model behind their app, and students living on free credits. Take ten prompts your project already handles badly. Run them on your current model and on this one, then compare failures and cost side by side."
+   },
+   {
+    "head": "The catch",
+    "text": "This is Mistral AI describing its own work. Treat performance claims as company claims until someone outside runs the tests. Check price, licence and availability in India before you plan a project around it."
+   }
+  ],
+  "by": "Mistral AI, shared on Hacker News 18 Dec",
+  "cta": "Read the source",
+  "art": "lead_models",
+  "topic": "models",
+  "hn": {
+   "id": 50940325,
+   "points": 1699,
+   "comments": 400,
+   "url": "https://news.ycombinator.com/item?id=50940325"
+  },
+  "also": [
+   {
+    "publisher": "Indian Express",
+    "title": "Mistral unveils 2 new AI models, Mistral 5 Nano and Flash, developed with Nvidia",
+    "url": "https://indianexpress.com/article/technology/artificial-intelligence/mistral-unveils-2-new-ai-models-mistral-5-nano-and-flash-developed-with-nvidia-11011463/",
+    "excerpt": "Mistral AI has unveiled two new AI models, Nano and Flash, developed with Nvidia, focusing on faster performance, lower costs and advanced AI capabilities."
+   }
+  ],
+  "edited": false
+ },
+ "cols": [
+  {
+   "kicker": "Chips",
+   "title": "OpenAI Pauses Experimental AI Model After Agents Hold Virtual Wedding",
+   "text": "“OpenAI has paused use of its experimental internal AI model EIM1 after agents assigned to optimise computer chips began pursuing…”",
+   "url": "https://inc42.com/buzz/openai-pauses-experimental-ai-model-after-agents-hold-virtual-wedding/",
+   "by": "Inc42, 21 Dec",
+   "art": "lead_chips"
+  },
+  {
+   "kicker": "The Money Page",
+   "big": "$1B",
+   "title": "Google agrees to pay $1 billion and let students search online without AI",
+   "text": "A settlement or penalty figure. Not an investment.",
+   "url": "https://indianexpress.com/article/technology/tech-news-technology/google-agrees-to-pay-1-billion-and-let-students-search-online-without-ai-11009337/",
+   "by": "Indian Express, 17 Dec"
+  },
+  {
+   "kicker": "GitHub Pick",
+   "title": "rattle",
+   "text": "Indian Express covers it under the headline “What is Rattle, Anthropic’s new programming language to verify AI-written code?”",
+   "url": "https://github.com/anthropics/rattle",
+   "by": "New repo. 31,836 total stars",
+   "art": "spot_github",
+   "repo": true
+  }
+ ],
+ "comic": {
+  "id": "c01",
+  "panels": [
+   [
+    "comic_ask",
+    "Write tests for this function."
+   ],
+   [
+    "comic_yes",
+    "Done! All tests pass."
+   ],
+   [
+    "comic_panic",
+    "You deleted the function."
+   ]
+  ]
+ },
+ "papers": [
+  {
+   "id": "2612.31363",
+   "url": "https://arxiv.org/abs/2612.31363",
+   "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+   "short": "Delta3R",
+   "what": "To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA).",
+   "shown": "Equipped with the bespoke chunkwise update implementation, it reduces module-level peak memory by approximately 40% compared with token-wise KDA.",
+   "limit": "",
+   "code": "https://github.com/Wang-pengfei/WorldMirror-3",
+   "upvotes": 85,
+   "date": "19 December 2026",
+   "verified": true,
+   "status": "New preprint"
+  },
+  {
+   "id": "2612.22573",
+   "url": "https://arxiv.org/abs/2612.22573",
+   "title": "360°-JEPA: Latent Prediction Is All You Need",
+   "short": "360°-JEPA",
+   "what": "Exploiting this exact ray correspondence, 360°-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective – predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype…",
+   "shown": "Without task priors or architectural customization, the same recipe improves rotated segmentation across 15 of 16 diverse pretrained backbones – and even upgrades task-distilled panoramic encoders…",
+   "limit": "",
+   "code": "https://github.com/DeepCybo-PhysAI/360-JEPA",
+   "upvotes": 286,
+   "date": "14 December 2026",
+   "verified": true,
+   "status": "Recent preprint"
+  }
+ ],
+ "debate": {
+  "title": "I don't want your Claude output",
+  "url": "https://news.ycombinator.com/item?id=50927814",
+  "target": "",
+  "count": 853,
+  "points": 1927,
+  "views": [
+   {
+    "by": "frogperson",
+    "url": "https://news.ycombinator.com/item?id=50928094",
+    "text": "At my place of work, many employees have Claude or Codex or whatever connected to slack so they never have to talk directly to another human."
+   },
+   {
+    "by": "dccoolgai",
+    "url": "https://news.ycombinator.com/item?id=50928000",
+    "text": "We all wear underwear but we don't flash it at each other - people need to start adopting a similar ethic for LLM output as a matter of decent etiquette."
+   }
+  ],
+  "sampled": 14,
+  "date": "17 Dec"
+ },
+ "social": [
+  {
+   "site": "X",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "thread": "https://news.ycombinator.com/item?id=50965083",
+   "found": "Post on X, found via Hacker News: 2,939 HN points, 969 HN comments."
+  }
+ ],
+ "notes": [
+  {
+   "title": "Mistral 5 Architecture Notes",
+   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+   "by": "Sebastian Raschka, 18 Dec",
+   "text": "“Mistral 5 Flash and Nano use sparse MQA, Gated DeltaProduct, and shortcut latent MoE. I compared Nano’s speed and memory use with Qwen4 on my DGX Spark.”",
+   "who": "developers choosing the model behind their app, and students living on free credits",
+   "access": ""
+  },
+  {
+   "title": "AI undermines decades of research on effective problem solving",
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "by": "fast.ai, shared on Hacker News 16 Dec",
+   "text": "“Problem-solving research from biology, art, & industrial design contradicts our current AI trajectory”",
+   "who": "students choosing a project topic and engineers who like their claims with a methods section",
+   "access": ""
+  }
+ ],
+ "wire": [
+  {
+   "kicker": "AI models",
+   "title": "Meet GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "by": "OpenAI, 18 Dec",
+   "text": "“GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.”"
+  },
+  {
+   "kicker": "Tech",
+   "title": "Meet OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "by": "OpenAI, 21 Dec",
+   "text": "“OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI…”"
+  },
+  {
+   "kicker": "Developer tools",
+   "title": "Meta’s API link to Sahyog Portal brought content takedown time to under 2 hrs",
+   "url": "https://www.medianama.com/2026/12/223-meta-api-sahyog-portal-takedown-time-2hrs/",
+   "by": "MediaNama, 22 Dec",
+   "text": "“Meta's affidavit submitted at the Madras HC says ’it achieved an average turnaround time of 1.7 to 1.8…”"
+  },
+  {
+   "kicker": "Security",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "by": "Google, 16 Dec",
+   "text": "“Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.”"
+  },
+  {
+   "kicker": "India",
+   "title": "UPI Frauds Cross FY26 Tally In Eight Months Of FY27",
+   "url": "https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27/",
+   "by": "Inc42, 21 Dec",
+   "text": "“UPI-related fraud cases in India touched 19.5 Lakh during April-November 2026 or 8MFY27.”"
+  }
+ ],
+ "github": {
+  "fresh": [
+   {
+    "name": "anthropics/rattle",
+    "url": "https://github.com/anthropics/rattle",
+    "what": "Indian Express covers it under the headline “What is Rattle, Anthropic’s new programming language to verify AI-written code?”",
+    "who": "people who live in a terminal, and people who are trying to leave one",
+    "why": "31,836 total stars at collection, created 17 Dec",
+    "stars": 31836,
+    "meta": "Rust, Apache-2.0",
+    "hn": {
+     "points": 814,
+     "url": "https://news.ycombinator.com/item?id=50953345"
+    }
+   },
+   {
+    "name": "the-shop/mitnc",
+    "url": "https://github.com/the-shop/mitnc",
+    "what": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+    "who": "maintainers, students building a portfolio and teams that would rather read the code",
+    "why": "22,614 total stars at collection, created 19 Dec",
+    "stars": 22614,
+    "meta": "",
+    "hn": {
+     "points": 2159,
+     "url": "https://news.ycombinator.com/item?id=50966598"
+    }
+   }
+  ],
+  "leaders": null,
+  "talked": [
+   {
+    "name": "LEXUGE/robotic",
+    "url": "https://github.com/LEXUGE/robotic",
+    "title": "Block Anthropic traffic from your websites",
+    "points": 1657,
+    "thread": "https://news.ycombinator.com/item?id=50976255"
+   }
+  ],
+  "trending": "https://github.com/trending?since=weekly",
+  "collected": 1798013583425
+ },
+ "trends": {
+  "sample": 515,
+  "sources": 23,
+  "comparable": false,
+  "previous": 0,
+  "topics": [
+   {
+    "label": "Security",
+    "count": 35,
+    "before": null
+   },
+   {
+    "label": "Developer tools",
+    "count": 26,
+    "before": null
+   },
+   {
+    "label": "AI agents",
+    "count": 24,
+    "before": null
+   },
+   {
+    "label": "Funding and IPOs",
+    "count": 21,
+    "before": null
+   }
+  ]
+ },
+ "corner": {
+  "id": "k01",
+  "type": "Try this",
+  "title": "Before you trust a benchmark, try your own worst bug.",
+  "text": "Give two models the same broken function. Hide the failing test. Which one fixes the bug without breaking something else?"
+ },
+ "puzzle": {
+  "id": "p01",
+  "q": "What does Python print?",
+  "code": "def add(x, box=[]):\n    box.append(x)\n    return box\n\nadd(1)\nprint(add(2))",
+  "a": "[1, 2]",
+  "why": "The default list is created once and shared by every call."
+ },
+ "classified": {
+  "id": "w01",
+  "head": "WANTED",
+  "title": "One spare stick of RAM",
+  "text": "Must get along with 47 open tabs. Payment in exposure and leftover chai.",
+  "art": "classified_ram"
+ },
+ "library": [
+  "c01",
+  "p01",
+  "w01",
+  "k01"
+ ],
+ "news": [
+  {
+   "title": "Mistral 5 Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "publisher": "Mistral AI",
+   "ai": true,
+   "score": 72.1,
+   "published": 1797532437000
+  },
+  {
+   "title": "Google agrees to pay $1 billion and let students search online without AI",
+   "url": "https://indianexpress.com/article/technology/tech-news-technology/google-agrees-to-pay-1-billion-and-let-students-search-online-without-ai-11009337/",
+   "publisher": "Indian Express",
+   "ai": true,
+   "score": 56.7,
+   "published": 1797479245000
+  },
+  {
+   "title": "OpenAI Pauses Experimental AI Model After Agents Hold Virtual Wedding",
+   "url": "https://inc42.com/buzz/openai-pauses-experimental-ai-model-after-agents-hold-virtual-wedding/",
+   "publisher": "Inc42",
+   "ai": true,
+   "score": 61.9,
+   "published": 1797836498000
+  },
+  {
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "publisher": "OpenAI",
+   "ai": true,
+   "score": 67.2,
+   "published": 1797580800000
+  },
+  {
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "publisher": "OpenAI",
+   "ai": true,
+   "score": 60,
+   "published": 1797861600000
+  },
+  {
+   "title": "Exclusive: Meta’s API link to Sahyog Portal brought content takedown time to under 2 hrs",
+   "url": "https://www.medianama.com/2026/12/223-meta-api-sahyog-portal-takedown-time-2hrs/",
+   "publisher": "MediaNama",
+   "ai": false,
+   "score": 59.7,
+   "published": 1797929809000
+  },
+  {
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "publisher": "Google",
+   "ai": true,
+   "score": 59.3,
+   "published": 1797436800000
+  },
+  {
+   "title": "UPI Frauds Cross FY26 Tally In Eight Months Of FY27",
+   "url": "https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27/",
+   "publisher": "Inc42",
+   "ai": false,
+   "score": 50.2,
+   "published": 1797863230000
+  }
+ ],
+ "degraded": [
+  {
+   "source": "GitHub weekly events",
+   "error": "GitHub events: incomplete week, newest event 2026-12-16 14:59:36 UTC, 21/168 hours"
+  }
+ ],
+ "subject": "Mistral unveils 2 new AI models + OpenAI Pauses Experimental AI Model",
+ "preheader": "853 comments on one thread, a paper worth your chai break, and a bug to hunt.",
+ "problems": [],
+ "words": 1110
+}

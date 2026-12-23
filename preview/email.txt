@@ -1,0 +1,168 @@
+AI shit By Akshit
+Vol. 01 | No. 01 | December 16–22, 2026 | THE WEEKLY EDITION
+
+============================================================
+THE BIG STORY
+============================================================
+MISTRAL UNVEILS 2 NEW AI MODELS
+Mistral AI and Indian Express both had something to say.
+
+Mistral AI’s announcement did the rounds this week. Indian Express summed it up: “Mistral AI has unveiled two new AI models, Nano and Flash, developed with Nvidia, focusing on faster performance, lower costs and advanced AI capabilities.”
+
+Developers noticed too. The Hacker News thread had 1,699 points and 400 comments when we collected it.
+
+Who should care: Developers choosing the model behind their app, and students living on free credits. Take ten prompts your project already handles badly. Run them on your current model and on this one, then compare failures and cost side by side.
+
+The catch: This is Mistral AI describing its own work. Treat performance claims as company claims until someone outside runs the tests. Check price, licence and availability in India before you plan a project around it.
+
+Mistral AI, shared on Hacker News 18 Dec
+Read the source: https://mistral.ai/news/mistral-5/
+Also: Indian Express, https://indianexpress.com/article/technology/artificial-intelligence/mistral-unveils-2-new-ai-models-mistral-5-nano-and-flash-developed-with-nvidia-11011463/
+
+[Chips]
+OpenAI Pauses Experimental AI Model After Agents Hold Virtual Wedding
+“OpenAI has paused use of its experimental internal AI model EIM1 after agents assigned to optimise computer chips began pursuing…”
+Inc42, 21 Dec
+https://inc42.com/buzz/openai-pauses-experimental-ai-model-after-agents-hold-virtual-wedding/
+
+[The Money Page]
+$1B | Google agrees to pay $1 billion and let students search online without AI
+A settlement or penalty figure. Not an investment.
+Indian Express, 17 Dec
+https://indianexpress.com/article/technology/tech-news-technology/google-agrees-to-pay-1-billion-and-let-students-search-online-without-ai-11009337/
+
+[GitHub Pick]
+rattle
+Indian Express covers it under the headline “What is Rattle, Anthropic’s new programming language to verify AI-written code?”
+New repo. 31,836 total stars
+https://github.com/anthropics/rattle
+
+============================================================
+MORE FROM THE WIRE
+============================================================
+* Meet GPT-Live-1.2 with full-duplex video
+  “GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.”
+  OpenAI, 18 Dec: https://openai.com/index/introducing-gpt-live-1-2
+
+* Meet OpenAI Voyager
+  “OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI…”
+  OpenAI, 21 Dec: https://openai.com/index/voyager
+
+* Meta’s API link to Sahyog Portal brought content takedown time to under 2 hrs
+  “Meta's affidavit submitted at the Madras HC says ’it achieved an average turnaround time of 1.7 to 1.8…”
+  MediaNama, 22 Dec: https://www.medianama.com/2026/12/223-meta-api-sahyog-portal-takedown-time-2hrs/
+
+* Advancing frontier cyber defense with Gemini Titanium
+  “Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.”
+  Google, 16 Dec: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+
+* UPI Frauds Cross FY26 Tally In Eight Months Of FY27
+  “UPI-related fraud cases in India touched 19.5 Lakh during April-November 2026 or 8MFY27.”
+  Inc42, 21 Dec: https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27/
+
+============================================================
+THE DAILY BUG
+============================================================
+1. Write tests for this function.
+2. Done! All tests pass.
+3. You deleted the function.
+
+============================================================
+PAPER OF THE WEEK
+============================================================
+Delta3R: Delta Memory for Streaming 3D Reconstruction
+New preprint (arXiv does not peer review) | arXiv 2612.31363 | submitted 19 December 2026. 85 upvotes on Hugging Face at collection.
+The idea, from the abstract: “To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA).”
+What they report: “Equipped with the bespoke chunkwise update implementation, it reduces module-level peak memory by approximately 40% compared with token-wise KDA.”
+Limitation: this is a preprint and we have read only the abstract, which names no limitation. Check the paper’s own section before you build on it.
+https://arxiv.org/abs/2612.31363
+Code: https://github.com/Wang-pengfei/WorldMirror-3
+
+============================================================
+RUNNER-UP PAPER
+============================================================
+360°-JEPA: Latent Prediction Is All You Need
+Recent preprint (arXiv does not peer review) | arXiv 2612.22573 | submitted 14 December 2026. 286 upvotes on Hugging Face at collection.
+The idea, from the abstract: “Exploiting this exact ray correspondence, 360°-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective – predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype…”
+https://arxiv.org/abs/2612.22573
+Code: https://github.com/DeepCybo-PhysAI/360-JEPA
+
+============================================================
+ACROSS THE INTERNET: HACKER NEWS
+============================================================
+853 comments on: I don't want your Claude output
+https://news.ycombinator.com/item?id=50927814
+One view, frogperson: “At my place of work, many employees have Claude or Codex or whatever connected to slack so they never have to talk directly to another human.”
+Another view, dccoolgai: “We all wear underwear but we don't flash it at each other - people need to start adopting a similar ethic for LLM output as a matter of decent etiquette.”
+Two voices from 14 top replies we read, not a poll. The rest are in the thread.
+[X] “Anthropic is becoming one of the greatest threats to scientific freedom” (one user’s post)
+Post on X, found via Hacker News: 2,939 HN points, 969 HN comments.
+https://twitter.com/mark_k/status/2134189805395120497
+
+============================================================
+FIELD NOTES
+============================================================
+Mistral 5 Architecture Notes
+“Mistral 5 Flash and Nano use sparse MQA, Gated DeltaProduct, and shortcut latent MoE. I compared Nano’s speed and memory use with Qwen4 on my DGX Spark.”
+Worth a click for developers choosing the model behind their app, and students living on free credits.
+Sebastian Raschka, 18 Dec: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html
+
+AI undermines decades of research on effective problem solving
+“Problem-solving research from biology, art, & industrial design contradicts our current AI trajectory”
+Worth a click for students choosing a project topic and engineers who like their claims with a methods section.
+fast.ai, shared on Hacker News 16 Dec: https://www.fast.ai/posts/2026-12-09-problem-finding/
+
+============================================================
+THE REPO RACK
+============================================================
+anthropics/rattle
+Indian Express covers it under the headline “What is Rattle, Anthropic’s new programming language to verify AI-written code?”
+For people who live in a terminal, and people who are trying to leave one.
+Why it stood out: 31,836 total stars at collection, created 17 Dec.
+https://github.com/anthropics/rattle
+
+the-shop/mitnc
+MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
+For maintainers, students building a portfolio and teams that would rather read the code.
+Why it stood out: 22,614 total stars at collection, created 19 Dec.
+https://github.com/the-shop/mitnc
+
+LEXUGE/robotic: Block Anthropic traffic from your websites
+Not new, but discussed: 1,657 points on Hacker News.
+https://github.com/LEXUGE/robotic
+
+No weekly star or fork leaderboard this time: the free public event data missed too much of the week for a fair ranking.
+Official weekly Trending: https://github.com/trending?since=weekly
+
+Counting headlines: Security 35, Developer tools 26, AI agents 24, Funding and IPOs 21. Sample: 515 deduplicated headlines from 23 sources. No growth claim, because last week was not sampled the same way.
+
+============================================================
+AKSHIT'S CORNER: TRY THIS
+============================================================
+Before you trust a benchmark, try your own worst bug.
+Give two models the same broken function. Hide the failing test. Which one fixes the bug without breaking something else?
+
+============================================================
+THE BUG HUNT
+============================================================
+What does Python print?
+def add(x, box=[]):
+    box.append(x)
+    return box
+
+add(1)
+print(add(2))
+
+============================================================
+WANTED (CLASSIFIEDS, SATIRE)
+============================================================
+One spare stick of RAM
+Must get along with 47 open tabs. Payment in exposure and leftover chai.
+
+ANSWER: [1, 2]. The default list is created once and shared by every call.
+
+============================================================
+That is the paper. Fold it, forward it, or line a drawer with it. Reply to this email and tell me what I missed.
+Counts and star totals collected 2026-12-23 13:43 IST. Short quotes belong to their publishers. Illustrations are drawings, not news photos.
+Stop getting this paper: mailto:owner@your-domain.invalid?subject=STOP%20AI%20shit%20By%20Akshit&body=Please%20stop%20sending%20me%20the%20paper.%20Code%3A%20
+Unsubscribe opens an email that says STOP. Send it and Akshit removes you before the next issue.
